@@ -1,1 +1,1 @@
-Welcome to the Sonolus-wiki-zh_cn wiki!
+点击前往[主页](https://github.com/ReiKohaku/Sonolus-wiki-zh_cn/wiki/%E4%B8%BB%E9%A1%B5)
