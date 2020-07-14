@@ -12,7 +12,7 @@ Sonolus中间语言（SIL）就是为此而创建的。
 
 SIL代码存储为纯文本，可以在任何文本编辑器中编辑。
 
-若想要把SIL代码编译为**level.json**，请使用[编译器](https://sonolos.com/developer/compiler/)。
+若想要把SIL代码编译为**level.json**，请使用[编译器](https://sonolus.com/developer/compiler/)。
 
 在输入level（JSON）时，不需要提供**脚本**和**节点**键值。
 
