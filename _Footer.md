@@ -1,0 +1,1 @@
+> 如果您发现翻译不准确，请您参照[原文](https://github.com/NonSpicyBurrito/sonolus-wiki/wiki)，给我们提供更好的翻译建议。在此向您表示衷心的感谢。
